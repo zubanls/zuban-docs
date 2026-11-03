@@ -6,6 +6,9 @@ All of these changes are highlights, there's always smaller bugfixes included.
 
 ### Unreleased
 
+- Make 3.15 the new default Python version
+- Implemented lazy imports (Python 3.15)
+
 ### 0.10.2 (2026-10-29)
 
 - Sys paths calculation was refactored and improved especially for
