@@ -6,8 +6,11 @@ All of these changes are highlights, there's always smaller bugfixes included.
 
 ### Unreleased
 
+### 0.11.0 (2026-10-29)
+
 - Make 3.15 the new default Python version
 - Implemented lazy imports (Python 3.15)
+- Fix venv Python version detection for uv where the version is specified differently
 
 ### 0.10.2 (2026-10-29)
 
