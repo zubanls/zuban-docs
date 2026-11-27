@@ -6,6 +6,10 @@ All of these changes are highlights, there's always smaller bugfixes included.
 
 ### Unreleased
 
+### 0.11.1 (2026-11-27)
+
+- Fix an annoying bug around keyword argument goto (LSP)
+
 ### 0.11.0 (2026-11-26)
 
 - Make 3.15 the new default Python version
