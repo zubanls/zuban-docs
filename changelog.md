@@ -6,6 +6,10 @@ All of these changes are highlights, there's always smaller bugfixes included.
 
 ### Unreleased
 
+### 0.11.2 (2026-12-06)
+
+- Fix hopefully the last invalidation issue (LSP)
+
 ### 0.11.1 (2026-11-27)
 
 - Fix an annoying bug around keyword argument goto (LSP)
