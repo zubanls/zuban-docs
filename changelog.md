@@ -6,6 +6,10 @@ All of these changes are highlights, there's always smaller bugfixes included.
 
 ### Unreleased
 
+- Union math in ambiguous cases no longer leads to the error code `arg-type`,
+  it's now `call-overload`. This was a remnant of Mypy's overload logic, that
+  is able to lead to wrong return types.
+
 ### 0.11.2 (2026-12-06)
 
 - Fix hopefully the last invalidation issue (LSP)
